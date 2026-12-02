@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-01T01:22:09.962Z",
+  "completedAt": "2026-12-02T10:20:44.636Z",
   "schedule": "12h",
   "runner": "discovery-pipeline",
   "steps": [
@@ -10,21 +10,21 @@
   ],
   "scrape": {
     "breakdown": {
-      "app_store": 150,
-      "play_store": 104,
+      "app_store": 0,
+      "play_store": 109,
       "reddit": 0,
       "forum": 0,
       "social": 0,
       "product_review": 80,
       "quick_commerce": 0
     },
-    "incoming": 334,
-    "added": 110,
-    "skippedDuplicates": 224,
-    "total": 25021,
-    "afterFilter": 13222,
-    "chunkCount": 529,
-    "normalizedAt": "2026-12-01T01:22:09.136Z"
+    "incoming": 189,
+    "added": 78,
+    "skippedDuplicates": 111,
+    "total": 25099,
+    "afterFilter": 13262,
+    "chunkCount": 531,
+    "normalizedAt": "2026-12-02T10:20:43.772Z"
   },
   "themes": 10,
   "validationPassed": 10,
