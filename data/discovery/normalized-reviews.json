@@ -202346,5 +202346,454 @@
     "keywords": [],
     "textHash": "db7c7d1ba74851ff2efb020168e30d6da8cb34cf265d3d33faddf2e1f033126d",
     "wordCount": 62
+  },
+  {
+    "id": "playstore-blinkit-9daef4c8-b9b8-42d1-9cb7-5a1df99d7a49",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "Misleading listings and zero accountability Extremely disappointed with Blinkit’s deceptive practices. They display high-demand, updated product listings on the app to lure buyers, only to deliver regular, older stock instead. To make matters worse, their customer support refuses to acknowledge the mismatch or take responsibility for false product information. Beware and double-check what you actually receive!",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=9daef4c8-b9b8-42d1-9cb7-5a1df99d7a49",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "4f17462ea929f13c18c72a4b091dac32573914d97651ddc6dfe62ac207be023b",
+    "wordCount": 56
+  },
+  {
+    "id": "playstore-blinkit-b524405c-d637-430b-8849-d32479db8ee4",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "Absolutely pathetic experience! Ordered 3 packs of Kinder Joy Doom Days Edition and received completely different products. Even worse, customer support is a nightmare! Despite providing multiple clear photographs, I was repeatedly asked the same questions instead of receiving a proper resolution. Why should customers waste their time chasing refunds for mistakes made by Blinkit? Useless support, zero accountability and extremely disappointing service. Completely regret ordering from this app!",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=b524405c-d637-430b-8849-d32479db8ee4",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "90b6cf75d112612636127e61c382852a431a68ab4cd047fd52542801a5ae4f98",
+    "wordCount": 69
+  },
+  {
+    "id": "playstore-blinkit-8a6af3ec-a126-415a-951d-7773804833e2",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "Stupidest customer service. good for nothing support assistants",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=8a6af3ec-a126-415a-951d-7773804833e2",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "c57d039ccf8cd577f9de7a6e1fff1d682fe0a350f3efc6498bb83d11d85f3190",
+    "wordCount": 8
+  },
+  {
+    "id": "playstore-blinkit-96b0faee-53e6-46ea-94af-572d1c416033",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "I don't want advertisements popping up during my work.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=96b0faee-53e6-46ea-94af-572d1c416033",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "08c03e517ac15d1c00d084976982d5df48ecc8f3fce30f6e76f91ff6472601a9",
+    "wordCount": 9
+  },
+  {
+    "id": "playstore-blinkit-566194d0-764d-4996-944a-b82d89ed9104",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "They listed two items at the same price and collected payment for both, but then sent only one item. Since they charged for both but failed to refund the amount for the missing item, this does not seem like proper management.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=566194d0-764d-4996-944a-b82d89ed9104",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "bd844419f460b7469de69d55eb3e7cd27e98f9fc5f4902a81955631610cd0a6c",
+    "wordCount": 41
+  },
+  {
+    "id": "playstore-blinkit-aa60cbc2-3fef-41b9-b0ad-4d9b67fd1a24",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "it was so bad we ordered a moisturizer and they didn't deliver it and now they are not sending the moisturizer or the money back",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=aa60cbc2-3fef-41b9-b0ad-4d9b67fd1a24",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "ddaba659249b5378fe2f183aeb324191cc27489d78ead1ed98b9397e9ddd20ea",
+    "wordCount": 25
+  },
+  {
+    "id": "playstore-blinkit-e0d18733-72ff-49ba-9077-7d971caea707",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "The delivery person is behaving very badly. Waste.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=e0d18733-72ff-49ba-9077-7d971caea707",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "bac144b8f11ece3e3fce20443a44c0ce0ca69f42ad7fb951649fadeb8bfff671",
+    "wordCount": 8
+  },
+  {
+    "id": "playstore-blinkit-19a2172b-de51-4b23-a75d-ecac1f61180b",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 4,
+    "text": "In Jamnagar, very good satisfactory experience in two orders we had placed during last six months. Quite appreciable.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=19a2172b-de51-4b23-a75d-ecac1f61180b",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "0b591e0bdd3d71f6f8e6cbf9375de4abf79df0612e2e1c0a53f74f3f32bb5167",
+    "wordCount": 18
+  },
+  {
+    "id": "playstore-blinkit-10e0d127-527f-44de-b2dd-c0f1773caee5",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 5,
+    "text": "very useful for us we get every product easily",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=10e0d127-527f-44de-b2dd-c0f1773caee5",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "2adb16fe972970557ff6cc040212355aed9dc130bbcd1f2e4ae17745073b3f6a",
+    "wordCount": 9
+  },
+  {
+    "id": "playstore-blinkit-92eb3ea7-3216-4d88-a360-aa9528685c04",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "bahot ganda tomato bheja hai or ritun ya rifund nahi de rahe hai ek dum bakwas hai",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=92eb3ea7-3216-4d88-a360-aa9528685c04",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "888c77bdfea66ad09e96fdcdf379cbd5edf91d3f10bb2661278e0476b809c44c",
+    "wordCount": 17
+  },
+  {
+    "id": "playstore-blinkit-ab541ead-b8ab-4040-86eb-37f0f8b5e596",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "My experience was not good, that is why I am writing. I ordered a heating bag and within just a few after I wanted to return and they refused and said we are not concerned, contact brand for return Should a business conclude that order from here and if you want to return go to the brand which is not in your city and Kms away? I would ask Blinkit to please review your policies",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=ab541ead-b8ab-4040-86eb-37f0f8b5e596",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "30154999bb5216b08176b7c71ed004008f616324adc4c5962ddf0e2ab562fa5d",
+    "wordCount": 75
+  },
+  {
+    "id": "playstore-blinkit-dad9b679-5eb1-4acd-97ff-250b5fb1e9a6",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 3,
+    "text": "day by day handling charges increase by your app, before 2 month I am start buying, then handling charges were Rs. 5 after some increase by 1 rs. and now increase by rs. 5 rs. so now handling charges is rs. 11. day by day you increase this. Kindly focus on this.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=dad9b679-5eb1-4acd-97ff-250b5fb1e9a6",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "3f5a6865772d25b08ea3a0070957c07b71f289b1285cd001b3b304d75fbc8e65",
+    "wordCount": 52
+  },
+  {
+    "id": "playstore-blinkit-f806ebda-0c23-45ed-8433-a25151624d20",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 5,
+    "text": "This app makes my life easier and hastle free",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=f806ebda-0c23-45ed-8433-a25151624d20",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "26dde337a4141c7ece1f0abca146fca188407e605495adbdaf8aca79e4640675",
+    "wordCount": 9
+  },
+  {
+    "id": "playstore-blinkit-f225bdaf-fbcb-477f-bcec-6f884ec95132",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 5,
+    "text": "fresh and quality groceries with premium delivery service.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=f225bdaf-fbcb-477f-bcec-6f884ec95132",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "5dab8e755e4dd7c3f3a1443a8966d6d887898cd066d227f1a96c0a81ae19cb96",
+    "wordCount": 8
+  },
+  {
+    "id": "playstore-blinkit-2d4e11dc-9346-4d79-b56e-ff90fa675495",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 5,
+    "text": "very useful app and survice is very comfortable smooth all products price is budget friendly",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=2d4e11dc-9346-4d79-b56e-ff90fa675495",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "b73169fad393c85abc840e89888962256da24bd3d61f09e3c0a6fc0f59d87901",
+    "wordCount": 15
+  },
+  {
+    "id": "playstore-blinkit-2aa5f629-ddb0-4887-a1f2-d74482ecb74f",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "I recently placed an order for some items. I haven't received my order, but the Blinkit app shows \"Order Received\" and says help is being attempted, yet I'm getting no assistance whatsoever. Nor am I being contacted by the delivery person who was supposed to deliver the order. If the order hasn't even reached me, how can it show as \"Received\"? Has fraud started? Are the delivery boys involved in some scam?",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=2aa5f629-ddb0-4887-a1f2-d74482ecb74f",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "b0ca69576afc80e2300124285f7b3c2f8103801e8dfdbf347aae9865ee9edeff",
+    "wordCount": 72
+  },
+  {
+    "id": "playstore-blinkit-d5b5baab-9988-4b93-b0b0-849d04d4ae28",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 3,
+    "text": "It would be great if blinkit provide 200/- off or 'X' amount off for first order",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=d5b5baab-9988-4b93-b0b0-849d04d4ae28",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "c7ef6efdc0f69399559d8bcf0bc0f0d5f63868304104513364d63507a0b640d9",
+    "wordCount": 16
+  },
+  {
+    "id": "playstore-blinkit-0a88080e-2b8c-4888-84bf-c4ee799c7780",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 5,
+    "text": "Blinkit delivers all that is needed within time, has wide range of products to order.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=0a88080e-2b8c-4888-84bf-c4ee799c7780",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "84e10179b5f0b7492a531d3ddd57c9ee0316efa3fee7d2854b4a5127fe4e9dad",
+    "wordCount": 15
+  },
+  {
+    "id": "playstore-bigbasket-f291b2eb-7241-4b39-9634-080acead7c93",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "Bahut ghatiya application hai Gaye Price 899 par First login par 100 ka discount tha hata Diya payment mein",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=f291b2eb-7241-4b39-9634-080acead7c93",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "5da8d517e6e6018afa4a3ae77714a7bad92caf68b3b1f66cf7324035ff7a60c8",
+    "wordCount": 19
+  },
+  {
+    "id": "playstore-bigbasket-63574beb-b95c-4f4f-87b5-1c6b3f2d44ba",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "Bigbasket bought daily delivery services at my society from a local vendor. Now they have stopped bbdaily service at my society.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=63574beb-b95c-4f4f-87b5-1c6b3f2d44ba",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "6dc9c2c715ef1fcdadb8effcd409a8f40d3740b47957555fbc01e2349b180ef2",
+    "wordCount": 21
+  },
+  {
+    "id": "playstore-bigbasket-adb860d1-8139-4f50-a647-1e5e3b66e6e6",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "BigBasket repeatedly sent me promotional WhatsApp messages presenting conditional offers as confirmed account benefits. After downloading the app, I discovered I wasn't eligible for them. This is misleading advertising designed to attract customers through false promises. Stop misleading consumers. Promotional communication must be honest, transparent and accountable. fraudulent app. use at your own risk",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=adb860d1-8139-4f50-a647-1e5e3b66e6e6",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "0b5796e7ada0e7e2b4fc060f63ed8e96694f0f8ee3f52f01bc9b9c0d0d1ff670",
+    "wordCount": 54
+  },
+  {
+    "id": "playstore-bigbasket-c3c073e2-2819-4d53-8a4c-efd667ffeef1",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "Very bad experience, expired product received, no response from big basket team. Plz don't order from this app try other apps",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=c3c073e2-2819-4d53-8a4c-efd667ffeef1",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "5ef0117ec668fe6d6f24415267f76f43dc346ca21410e3fac22ac91d1f03917c",
+    "wordCount": 21
+  },
+  {
+    "id": "playstore-bigbasket-e4212053-731d-4201-bac0-f2ed40cef998",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "you can't buy eatables... because all of them are spoiled ones ...",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=e4212053-731d-4201-bac0-f2ed40cef998",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "381f04239169356c5c26d00bcb49c29377a895989b8bdcb2ba86194c7c721aaf",
+    "wordCount": 12
+  },
+  {
+    "id": "playstore-bigbasket-925824bb-fdba-4fbe-9a85-57f3315a5545",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 5,
+    "text": "gr8 thanks for delivering goods as per revised schedule. Always give option to customer for time selection while ordering.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=925824bb-fdba-4fbe-9a85-57f3315a5545",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "9d858abc886e9c01af1ba73febb7f87d1f48effa66490e70b2767f62de7ca5b9",
+    "wordCount": 19
+  },
+  {
+    "id": "playstore-bigbasket-66ed54af-7c98-4a42-86e3-a70fbc43b8a9",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 5,
+    "text": "Please joh bhi product order kartey hai oct 26 sey dec 26 manufacturing date key hi product bheje. or back date key items nahin bhejey",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=66ed54af-7c98-4a42-86e3-a70fbc43b8a9",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "a8e3dc746191dc8d2eeb8eb240e4c8a84d7f55d5a87098196b83bbf05b35bbea",
+    "wordCount": 25
+  },
+  {
+    "id": "playstore-bigbasket-2ddc6191-f5a1-4278-8f4b-978a8cc3d5a4",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 2,
+    "text": "I placed an order for two cartons of good life milk plus other products.My order is prepaid.Sorry to say that they did not keep the two cartons of milk which was urgently required.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=2ddc6191-f5a1-4278-8f4b-978a8cc3d5a4",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "84f2321625174d8953da472e3f3a788e3ee6fddc78d4c505d7c3cc3244492a70",
+    "wordCount": 33
+  },
+  {
+    "id": "playstore-bigbasket-a28557ca-20c4-41a8-9b25-c6079e7fd9fa",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "recharge for a month and now received message that my subscription service will be paused after 6 days. you must refund our balance to our account or give prior notice of a month or 3 month. Don't force us to buy unnecessary product. Refund our money to account.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=a28557ca-20c4-41a8-9b25-c6079e7fd9fa",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "2a349048358f636b2496a2277d7b54569f737c7e77ea00cde27aa484baa7d2b8",
+    "wordCount": 48
+  },
+  {
+    "id": "playstore-bigbasket-f4502997-5203-4ae8-a5a0-ba39222134c2",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 2,
+    "text": "Not recommended. fruits are sent raw most of the time and they mark vegetables delivered but don't deliver them. Don't do prepaid orders on this",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=f4502997-5203-4ae8-a5a0-ba39222134c2",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "5371645ae0d13bc5664a31bfac30600a1636259723ea0b79f684236cb134c053",
+    "wordCount": 25
+  },
+  {
+    "id": "playstore-bigbasket-7755f20e-5cb9-4d1c-ae1b-c2d00589b478",
+    "source": "play_store",
+    "date": "2026-12-05",
+    "rating": 5,
+    "text": "quick and efficient 24x7 grocery store for family",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=7755f20e-5cb9-4d1c-ae1b-c2d00589b478",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "b5f03bb3cbb71d578e2096e93ec8e449c2f7931f3bfa65d8d683e0b8f5685bd7",
+    "wordCount": 8
+  },
+  {
+    "id": "product-blinkit-a86583b6-db53-4df4-a339-719f0fcd6b31",
+    "source": "product_review",
+    "date": "2026-12-05",
+    "rating": 1,
+    "text": "Blinkit has become a scamming app now. if you order 3 items and if one item is not delivered. Then if we complain about it to them, firstly there won't be any support from Blinkit. It will take hours and hours for the support team to come and check. Even if they check, they will say that delivery was done with all the items. I am so done with this app. Hopeless people..",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=a86583b6-db53-4df4-a339-719f0fcd6b31",
+    "keywords": [
+      "blinkit"
+    ],
+    "textHash": "124288ad1ebf443bdaa9f5695a4293c4f2729d555b555c5a605345c29315cf11",
+    "wordCount": 73
   }
 ]
