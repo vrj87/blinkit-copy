@@ -17175,7 +17175,7 @@
   },
   {
     "chunkId": "chunk-555",
-    "reviewCount": 8,
+    "reviewCount": 25,
     "reviewIds": [
       "playstore-bigbasket-4cb7f6ff-5be3-47eb-8ee0-46a8a9d196a1",
       "playstore-bigbasket-769451c0-10e1-4c01-a79f-e18cbba6099e",
@@ -17184,7 +17184,97 @@
       "playstore-bigbasket-4c5598bf-04f0-4a62-98a5-93f84b8f9c0d",
       "playstore-bigbasket-7a793000-0826-49ff-9191-8e9dea1c41e1",
       "playstore-bigbasket-3f8c51a6-22ad-4b49-83b7-426100ad768d",
-      "product-blinkit-dc994cfc-11ad-4062-8904-8656127ce8ea"
+      "product-blinkit-dc994cfc-11ad-4062-8904-8656127ce8ea",
+      "appstore-blinkit-2",
+      "appstore-blinkit-5",
+      "appstore-blinkit-7",
+      "appstore-blinkit-8",
+      "appstore-blinkit-9",
+      "appstore-blinkit-10",
+      "appstore-blinkit-11",
+      "appstore-blinkit-13",
+      "appstore-blinkit-16",
+      "appstore-blinkit-18",
+      "appstore-blinkit-20",
+      "appstore-blinkit-21",
+      "appstore-blinkit-22",
+      "appstore-blinkit-23",
+      "appstore-blinkit-24",
+      "appstore-blinkit-26",
+      "appstore-blinkit-28"
+    ]
+  },
+  {
+    "chunkId": "chunk-556",
+    "reviewCount": 25,
+    "reviewIds": [
+      "appstore-blinkit-29",
+      "appstore-blinkit-31",
+      "appstore-blinkit-33",
+      "appstore-blinkit-34",
+      "appstore-blinkit-36",
+      "appstore-blinkit-37",
+      "appstore-blinkit-38",
+      "appstore-blinkit-39",
+      "appstore-blinkit-41",
+      "appstore-blinkit-42",
+      "appstore-blinkit-43",
+      "appstore-blinkit-44",
+      "playstore-blinkit-731890d5-b5cb-4531-9ad3-c72a7a9ede38",
+      "playstore-blinkit-a65242ba-c664-48bd-962c-bfe885296fbb",
+      "playstore-blinkit-594e5ced-3902-4932-8812-a7f38bf93dac",
+      "playstore-blinkit-2f5f0f38-bab9-4169-8f31-d58d56568e34",
+      "playstore-blinkit-f9af2737-dd29-4378-8498-5288cabcdfce",
+      "playstore-blinkit-ebe5dd52-4327-44f3-b873-210171f7b38c",
+      "playstore-blinkit-00690f9f-e868-4bad-8408-3a3ee137d4ea",
+      "playstore-blinkit-8648a89a-f665-4107-ae0c-27b124c16196",
+      "playstore-blinkit-36fc2860-6540-47f8-9753-7b528fe51e00",
+      "playstore-blinkit-a87f7903-4620-46f6-81fa-08fc17d4d7ad",
+      "playstore-blinkit-204e93f1-61bc-4009-8b92-3912ec80a58c",
+      "playstore-blinkit-d9e5a4c9-4417-4a65-92ed-45f64594e59c",
+      "playstore-blinkit-29e96017-a1f5-4180-a62b-0926394546dd"
+    ]
+  },
+  {
+    "chunkId": "chunk-557",
+    "reviewCount": 25,
+    "reviewIds": [
+      "playstore-blinkit-d9b3c3be-6ff5-4933-8501-8b0967544dad",
+      "playstore-bigbasket-7d1ac202-e5f1-4b2e-9a79-741159571c16",
+      "playstore-bigbasket-e71ef7ea-b46c-4436-a13e-5f2314d49561",
+      "playstore-bigbasket-351bbff2-0e68-486c-a199-0ee6d51ee263",
+      "playstore-bigbasket-2f768e47-8b44-4461-a8a3-1779f85843d9",
+      "playstore-bigbasket-43e1f23f-a26f-4af8-85fc-58507a462b05",
+      "playstore-bigbasket-a609b1e2-21a7-4a06-8a42-5decff777898",
+      "playstore-bigbasket-605ad89b-7389-4c1d-b25c-d9174eea2bb3",
+      "playstore-bigbasket-4428a67f-48e5-4ca2-a3d5-5c5fea5139e6",
+      "playstore-bigbasket-69eb28c6-e419-46a6-96fc-f844de914bce",
+      "playstore-bigbasket-b2288679-bd5f-45a9-8f86-9d1973ba69fa",
+      "playstore-bigbasket-75466b4c-cef6-40fb-b322-a901292d49df",
+      "playstore-bigbasket-4a11bf78-a53e-45d4-ae07-2e2092e65d97",
+      "playstore-bigbasket-fdb11ca3-fcfb-416b-925f-4eb0172eb14c",
+      "playstore-bigbasket-aedb9827-3851-4af7-9ab5-1d6c57039909",
+      "playstore-bigbasket-bf25655b-bb05-42d1-a345-db3869381326",
+      "playstore-bigbasket-c7b7d539-e9cc-4328-bf48-0cc44004f0e4",
+      "playstore-bigbasket-9d91bc48-0d33-4cc5-ba2b-3276e95f13bb",
+      "product-blinkit-719cdf1a-1c88-489b-b269-96485d864d13",
+      "product-blinkit-509a5ada-4bda-4c8e-81c5-a5f22aa24787",
+      "product-blinkit-0bcb3754-3372-4a9c-a629-b222f981f8ef",
+      "reddit-pp-1utf5m2",
+      "reddit-pp-1uz8132",
+      "reddit-pp-1v65ffg",
+      "reddit-pp-1va3d7v"
+    ]
+  },
+  {
+    "chunkId": "chunk-558",
+    "reviewCount": 5,
+    "reviewIds": [
+      "reddit-pp-1vasfid",
+      "reddit-pp-1vdpg2i",
+      "reddit-pp-1vp9n29",
+      "reddit-pp-1vrhub1",
+      "reddit-pp-1vs4r7h"
     ]
   }
 ]
