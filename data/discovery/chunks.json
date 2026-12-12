@@ -17330,7 +17330,7 @@
   },
   {
     "chunkId": "chunk-560",
-    "reviewCount": 23,
+    "reviewCount": 25,
     "reviewIds": [
       "playstore-bigbasket-e9f09fef-d310-4e0a-bbf6-33316601ba83",
       "playstore-bigbasket-ec590721-3c7a-473c-9fd1-e67988fcb5b6",
@@ -17354,7 +17354,40 @@
       "product-bigbasket-1debf433-b192-4f9c-b12e-6f0fc6dac5ee",
       "product-bigbasket-8f91a48a-4cb8-4062-8cfb-a790e8d7c6a4",
       "product-bigbasket-f61a93af-f837-489c-bd89-504768c83ad8",
-      "product-bigbasket-0a28b815-faef-4ca8-b635-a27be01d5798"
+      "product-bigbasket-0a28b815-faef-4ca8-b635-a27be01d5798",
+      "playstore-blinkit-7a569e68-3f2c-4c72-bc1f-903ed1dd51bf",
+      "playstore-blinkit-858bfcb0-ad1b-44a2-967f-0c45da848d01"
+    ]
+  },
+  {
+    "chunkId": "chunk-561",
+    "reviewCount": 25,
+    "reviewIds": [
+      "playstore-blinkit-6847fdf3-ae9b-49ef-8dac-d11e629808c5",
+      "playstore-blinkit-8d73aa65-1e16-4e41-ac90-30a1c20cfa07",
+      "playstore-blinkit-04f9840a-b763-4a47-b5a5-b8cb55f0796d",
+      "playstore-blinkit-9d26c39a-d815-47fb-98de-b4de0db3fa7e",
+      "playstore-blinkit-55c2353e-c2e7-4e8a-9828-810b57579b45",
+      "playstore-blinkit-d80b7c7b-42f4-4469-bc70-6047a444df41",
+      "playstore-bigbasket-53353547-0cbe-4841-a585-37200790d4f6",
+      "playstore-bigbasket-5df33c0b-cacd-483f-9d30-7d5ed31a1817",
+      "playstore-bigbasket-cc47464a-7d4e-4801-86a1-aec7a357f93a",
+      "playstore-bigbasket-3a9e8dab-e263-4223-a89a-8d3ddec1a1b8",
+      "playstore-bigbasket-4bb3c3c5-156f-43c2-ae5a-b8643eff6839",
+      "playstore-bigbasket-a363d455-7179-45d0-8354-211ebe8727fa",
+      "playstore-bigbasket-0e67a93a-5cb3-4d32-8df1-f8b0c320be49",
+      "playstore-bigbasket-76fe7af3-7584-4a93-99b4-b8bb4089aca3",
+      "playstore-bigbasket-0f8f04f4-0b59-4b3e-895a-9614b76461b7",
+      "playstore-bigbasket-3a3d6ae0-8718-45e2-a6d6-9728681ed2d0",
+      "playstore-bigbasket-2d95c1f9-7e26-4a73-a6b9-32ed2ec84308",
+      "product-blinkit-d8e19c6c-44f3-49f0-a3c0-c24e0a00e6fe",
+      "product-blinkit-5e4f970b-627a-4863-9df9-b5e38e528ca0",
+      "product-blinkit-49bc95d2-dd39-40b2-9d57-e0b6ae8960d1",
+      "product-blinkit-54b7a538-2ad1-46cd-af81-571058ba3ba3",
+      "product-blinkit-a5196291-f1f1-4469-ba75-85aadc954bdf",
+      "product-blinkit-715d1ed2-d02b-4684-b80e-96a755a5e572",
+      "product-blinkit-b9e4339b-49f3-496f-ae74-9bc6a31b5d91",
+      "product-bigbasket-ec2928bf-d83e-4f7f-870f-2c551a711d4c"
     ]
   }
 ]
