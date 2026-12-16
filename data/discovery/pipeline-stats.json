@@ -1,16 +1,16 @@
 {
-  "processedAt": "2026-12-16T05:56:05.661Z",
-  "inputCount": 27010,
-  "afterDedup": 27010,
-  "afterFilter": 14271,
-  "chunkCount": 571,
+  "processedAt": "2026-12-16T21:14:47.684Z",
+  "inputCount": 27148,
+  "afterDedup": 27148,
+  "afterFilter": 14355,
+  "chunkCount": 575,
   "sourceBreakdown": {
-    "play_store": 8711,
+    "play_store": 8756,
     "reddit": 412,
-    "app_store": 4092,
+    "app_store": 4128,
     "forum": 125,
     "social": 156,
-    "product_review": 775
+    "product_review": 778
   },
   "inputOrigin": "pipeline"
 }
