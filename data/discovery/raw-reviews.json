@@ -351885,5 +351885,642 @@
     "author_segment_hint": null,
     "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=dc5dd144-5c5d-4089-9a1e-a4427574dacc",
     "keywords": []
+  },
+  {
+    "id": "playstore-blinkit-91a33721-da5f-45d7-9fe6-9f5283dc2d65",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "best for on the go people",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=91a33721-da5f-45d7-9fe6-9f5283dc2d65",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-47484687-3375-4013-a07e-ad48c12a26af",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "poor app doesn't cancel order which are done by mistake and we receive less product",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=47484687-3375-4013-a07e-ad48c12a26af",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-8eea5245-c80c-4d34-99d5-03c660604cf6",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "don't use this app bad service",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=8eea5245-c80c-4d34-99d5-03c660604cf6",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-4c5ced78-2fb1-40d6-9973-131ed9d325dd",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "nice payment method",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=4c5ced78-2fb1-40d6-9973-131ed9d325dd",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-d35ef297-e2f8-4d51-87f2-587246f6840d",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "payment failed",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=d35ef297-e2f8-4d51-87f2-587246f6840d",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-1afa516a-1c80-4f9b-ae2d-33bedef3b057",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "Easy and user friendly process",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=1afa516a-1c80-4f9b-ae2d-33bedef3b057",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-9a2fe50f-3717-40a9-9399-5f40361fd64f",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "superb and fast delivery",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=9a2fe50f-3717-40a9-9399-5f40361fd64f",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-7cd1c48c-b935-4b02-bf05-ea75a4014859",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 3,
+    "text": "it is not available always on this area",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=7cd1c48c-b935-4b02-bf05-ea75a4014859",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-95c1f0be-dd74-4581-888a-26d0eeebe276",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 4,
+    "text": "fastest sarvice",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=95c1f0be-dd74-4581-888a-26d0eeebe276",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-79eef59b-eb8d-47b0-b926-f921c48d2bad",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "There are wide range of products available and the best part is the instant delivery service... I ordered my regular groceries from here and everytime I get the doorstep delivery within 15 minutes... The service provided by blinkit and the delivery guys are really awesome 👌 👏 👍",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=79eef59b-eb8d-47b0-b926-f921c48d2bad",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-bde6e9d1-e839-4573-917e-d49a2f5aad69",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "good work online portal",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=bde6e9d1-e839-4573-917e-d49a2f5aad69",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-2289532f-c603-41d4-9849-9fad2518d119",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "Top notch 😀",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=2289532f-c603-41d4-9849-9fad2518d119",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-a777060e-f142-4c28-9b24-bf65605d10dc",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "i ordered a lot of stuff but i recieved 2 -3 products less. there is no resolution or refund provided by the app. bad service.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=a777060e-f142-4c28-9b24-bf65605d10dc",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-62caed91-4f73-4836-802f-8af5db7d56e0",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "good dallbry",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=62caed91-4f73-4836-802f-8af5db7d56e0",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-3459949f-87a6-4dad-867f-f7d59ec08904",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "Blinkit's service is very good and the prices are also affordable. I have been using it for the last one year and I'm very happy and satisfied.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=3459949f-87a6-4dad-867f-f7d59ec08904",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-9d5db4fd-a13e-4c97-9dd4-7f43801d87ac",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "no proper response product selling bad condition support team not supporting. don't buy waste of time and money. i recently experienced",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=9d5db4fd-a13e-4c97-9dd4-7f43801d87ac",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-b51d2302-26d0-490b-9e41-5f2892c49518",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "speed of delivery",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=b51d2302-26d0-490b-9e41-5f2892c49518",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-6c7af3b2-d7b9-43ee-9d32-9c6201b1226c",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "taking handling charge is extra",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=6c7af3b2-d7b9-43ee-9d32-9c6201b1226c",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-5491f5e8-3321-41be-a61a-dd03330f45be",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "Amazing app for the future",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=5491f5e8-3321-41be-a61a-dd03330f45be",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-db642fe9-fd25-4760-bb99-845ffea334bf",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 4,
+    "text": "this great off blinkit and",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=db642fe9-fd25-4760-bb99-845ffea334bf",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-641c6dc8-7fa5-4dbc-919d-e24953427dd5",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "mera bhai tu meri jaan hai",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=641c6dc8-7fa5-4dbc-919d-e24953427dd5",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-7adfb33b-4cef-4686-829f-caaca09265cd",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "price jayada hai",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=7adfb33b-4cef-4686-829f-caaca09265cd",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-cad784d5-3b4b-45d8-aa26-e82d26fb836a",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "I am full happy ☺️ thank you",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=cad784d5-3b4b-45d8-aa26-e82d26fb836a",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-fce33bd1-d4fc-4570-84f5-1af884484c15",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "they charge 11rs to all orders plus sometimes the add 30rs when rider is not available to them or in peak time, and they mension in order summary that it's Free delhivery",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=fce33bd1-d4fc-4570-84f5-1af884484c15",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-3c371bf6-2938-499a-b5e8-8e6b1d405c0b",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 3,
+    "text": "sometimes dilir previous items , very difficult to get exchange anything",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=3c371bf6-2938-499a-b5e8-8e6b1d405c0b",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-93d9f8db-0dfe-4624-b28b-561925ecd363",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 2,
+    "text": "very nice attend",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=93d9f8db-0dfe-4624-b28b-561925ecd363",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-66667e3f-3230-4f40-8f5e-b115a9d918db",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "Well done app was Delivered on time",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=66667e3f-3230-4f40-8f5e-b115a9d918db",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-5777fb1b-ade6-4440-af43-28328c469b76",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "nice really helpful",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=5777fb1b-ade6-4440-af43-28328c469b76",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-9ae7c21e-e497-4a5b-bbec-da3ad25b35c5",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 4,
+    "text": "best app for instant shopping but it's need more stock and products",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=9ae7c21e-e497-4a5b-bbec-da3ad25b35c5",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-939007ad-6c17-4ca6-809d-8e89f2c1759f",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "best time",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=939007ad-6c17-4ca6-809d-8e89f2c1759f",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-3c930c23-1377-4b08-86ad-13d0d753b0c3",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "rudely behaviour of delivery boy",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=3c930c23-1377-4b08-86ad-13d0d753b0c3",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-feed92bb-3cf2-4820-9be1-da73929dfd0a",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "every thing is ok",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=feed92bb-3cf2-4820-9be1-da73929dfd0a",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-a9cb6514-89d6-4a2c-9853-c8ba0888bee1",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "my partner forever ♾️",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=a9cb6514-89d6-4a2c-9853-c8ba0888bee1",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-2a76a63d-cc58-4400-9be8-7fa72814a25e",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "wonderful for placing order",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=2a76a63d-cc58-4400-9be8-7fa72814a25e",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-blinkit-a6ea3001-04b0-40ec-a085-bb502aef5565",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "the worst mechanism. they are taking money and not delivering item. sometimes delivery person says inside the apartment but doesn't reach. no complaints window to speak, deliberate. only tailored reply. no money is returned. no further communication for low rating, help column. customer consideration is zero.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=a6ea3001-04b0-40ec-a085-bb502aef5565",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-b655b678-809d-4f45-8d94-54ff6be77246",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "Instamart and other apps deliver within 10min .but Bigbasket offering time slots not like this. every customer emergency time order items. but I am ordering 8:30am but order received 10am.not use this type of time slots deliveries.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=b655b678-809d-4f45-8d94-54ff6be77246",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-9fd18df9-7faf-49aa-87fc-dedc133e3a34",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 2,
+    "text": "DONOT TAKE HANDLING CHARGES",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=9fd18df9-7faf-49aa-87fc-dedc133e3a34",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-252883b8-2489-45ba-8aa3-4d005cec47d3",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "most disgusting app the delivery guys are the most worst and rude behaviour in here.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=252883b8-2489-45ba-8aa3-4d005cec47d3",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-75edbb8c-4690-4f41-b712-63bb68df64a0",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "delivering expired items....and not usable items...",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=75edbb8c-4690-4f41-b712-63bb68df64a0",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-eefbcd5c-f028-4b27-836c-4f88eeecce28",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "dilevery on time. Good quality. easy return policy",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=eefbcd5c-f028-4b27-836c-4f88eeecce28",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-7b2c7fd6-636c-47ff-83e3-35bcdd83cb16",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "i am satisfied with the services being provided at the platform.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=7b2c7fd6-636c-47ff-83e3-35bcdd83cb16",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-ce34d49c-51ec-4909-bc97-2ff934968f55",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "user friendly and worth is app",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=ce34d49c-51ec-4909-bc97-2ff934968f55",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-14f9287e-683e-4116-bf86-9cab5b4f1c01",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "excellent delivery behaviour",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=14f9287e-683e-4116-bf86-9cab5b4f1c01",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-8e29e43e-06d0-4342-9817-6883f3892f0c",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "super fast delivery quality number 1",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=8e29e43e-06d0-4342-9817-6883f3892f0c",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-611499ea-895c-4336-9669-f9ec4e9fe7cf",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "best delivery apps",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=611499ea-895c-4336-9669-f9ec4e9fe7cf",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-75e6f6e2-fb64-474e-a1d9-6bbad635468c",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "Good Service 💯 👍",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=75e6f6e2-fb64-474e-a1d9-6bbad635468c",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-05fa5915-c0d1-4ee5-96ff-8a8a4f6def3e",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 1,
+    "text": "There is no service available in NASHIK.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=05fa5915-c0d1-4ee5-96ff-8a8a4f6def3e",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-aeafc83b-5e55-4c21-9c8c-bf9718fdbbbc",
+    "source": "play_store",
+    "date": "2026-12-16",
+    "rating": 5,
+    "text": "Good for delivery",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=aeafc83b-5e55-4c21-9c8c-bf9718fdbbbc",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
+  },
+  {
+    "id": "playstore-bigbasket-516b572a-4adb-4a3a-99e3-f2a7579833ec",
+    "source": "play_store",
+    "date": "2026-12-15",
+    "rating": 5,
+    "text": "I'm happy 😊 and wonderful mene pehli bar ye app use Kiya our jada extra charge bhi nahi liya thankyou 👍 Bigbasket",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=516b572a-4adb-4a3a-99e3-f2a7579833ec",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ]
   }
 ]

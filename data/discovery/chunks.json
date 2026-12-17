@@ -17795,13 +17795,28 @@
   },
   {
     "chunkId": "chunk-575",
-    "reviewCount": 5,
+    "reviewCount": 20,
     "reviewIds": [
       "playstore-bigbasket-e01f6e69-bab6-4f11-9c17-68a69c2aa337",
       "playstore-bigbasket-99d6222d-631b-47e2-a22f-d1b3e454a7f2",
       "product-blinkit-b4ec69a6-b6cd-49bb-8f91-10d912fed7da",
       "product-blinkit-c8e783de-96d5-4432-97dd-2ab4547c89b1",
-      "product-bigbasket-dc5dd144-5c5d-4089-9a1e-a4427574dacc"
+      "product-bigbasket-dc5dd144-5c5d-4089-9a1e-a4427574dacc",
+      "playstore-blinkit-47484687-3375-4013-a07e-ad48c12a26af",
+      "playstore-blinkit-7cd1c48c-b935-4b02-bf05-ea75a4014859",
+      "playstore-blinkit-79eef59b-eb8d-47b0-b926-f921c48d2bad",
+      "playstore-blinkit-a777060e-f142-4c28-9b24-bf65605d10dc",
+      "playstore-blinkit-3459949f-87a6-4dad-867f-f7d59ec08904",
+      "playstore-blinkit-9d5db4fd-a13e-4c97-9dd4-7f43801d87ac",
+      "playstore-blinkit-fce33bd1-d4fc-4570-84f5-1af884484c15",
+      "playstore-blinkit-3c371bf6-2938-499a-b5e8-8e6b1d405c0b",
+      "playstore-blinkit-9ae7c21e-e497-4a5b-bbec-da3ad25b35c5",
+      "playstore-blinkit-a6ea3001-04b0-40ec-a085-bb502aef5565",
+      "playstore-bigbasket-b655b678-809d-4f45-8d94-54ff6be77246",
+      "playstore-bigbasket-252883b8-2489-45ba-8aa3-4d005cec47d3",
+      "playstore-bigbasket-eefbcd5c-f028-4b27-836c-4f88eeecce28",
+      "playstore-bigbasket-7b2c7fd6-636c-47ff-83e3-35bcdd83cb16",
+      "playstore-bigbasket-516b572a-4adb-4a3a-99e3-f2a7579833ec"
     ]
   }
 ]
