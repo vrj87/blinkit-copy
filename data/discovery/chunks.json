@@ -17981,7 +17981,7 @@
   },
   {
     "chunkId": "chunk-581",
-    "reviewCount": 17,
+    "reviewCount": 25,
     "reviewIds": [
       "playstore-bigbasket-021725d1-e43e-4722-ad2a-260c57ba52c6",
       "playstore-bigbasket-b15344cc-4cb4-4bc9-9e1a-5a8db50d77f1",
@@ -17999,7 +17999,34 @@
       "playstore-bigbasket-e19cc087-b65f-4ec5-88c9-5e2e46c9d07e",
       "playstore-bigbasket-f977aff7-d29e-493a-84a9-783d0c58e3c9",
       "playstore-bigbasket-40ef2ac4-68e2-4345-86e8-3ba48619c23d",
-      "product-bigbasket-204b1f23-d4cb-4f73-ad21-c224791733e2"
+      "product-bigbasket-204b1f23-d4cb-4f73-ad21-c224791733e2",
+      "playstore-blinkit-e71ece93-6690-4a6e-b315-9e11b55a64ed",
+      "playstore-blinkit-11760622-70ff-4709-b72d-1b526c4cd49a",
+      "playstore-blinkit-100d28eb-11a7-4271-bf01-7ab5a7e92762",
+      "playstore-blinkit-086373d1-06c1-480b-98b4-ea633b42faa6",
+      "playstore-blinkit-b2c6b4de-577a-4c9c-af31-1541cd9325c3",
+      "playstore-blinkit-9ec5af1d-d40b-40ae-bc9f-7a6adccfacf8",
+      "playstore-blinkit-e4ef2162-2987-4aea-95a0-8b051a2b3a7a",
+      "playstore-blinkit-23a345df-aa03-480a-8776-d5c7389de42f"
+    ]
+  },
+  {
+    "chunkId": "chunk-582",
+    "reviewCount": 13,
+    "reviewIds": [
+      "playstore-blinkit-1a95f392-42d3-4ab5-bc47-cdb0432592d6",
+      "playstore-bigbasket-4c679bdb-0447-4eab-a02a-38829dcd5d29",
+      "playstore-bigbasket-f336d9e2-d9c1-40ef-b832-230c7c56510d",
+      "playstore-bigbasket-9ffebd4a-fb67-4d94-a218-570fe296e5da",
+      "playstore-bigbasket-b7a7f970-c027-4e7d-a836-19c51a4cb4a7",
+      "playstore-bigbasket-49cea7ed-cea6-4dfe-b6e3-5c7eb438b132",
+      "playstore-bigbasket-398340a8-5041-4ee6-965a-436d69343578",
+      "playstore-bigbasket-40f7bc7a-a4da-4082-a4f6-91e08157279d",
+      "playstore-bigbasket-9eb28815-a440-4b66-895e-195bd1841a6e",
+      "playstore-bigbasket-385eea12-af33-45c3-a14d-0570a8545841",
+      "playstore-bigbasket-473722e9-d61d-4753-a2f4-d7d1dd12b991",
+      "playstore-bigbasket-bd12f70b-3e4d-4ff9-bd51-31c680da7c52",
+      "product-blinkit-3e35c6a0-7362-4a35-b5f8-76d238c2bd87"
     ]
   }
 ]
