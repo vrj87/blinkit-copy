@@ -18074,7 +18074,7 @@
   },
   {
     "chunkId": "chunk-584",
-    "reviewCount": 12,
+    "reviewCount": 25,
     "reviewIds": [
       "playstore-bigbasket-c0058f29-7125-41bb-ada5-6407a43339c2",
       "playstore-bigbasket-2dea92c3-5702-4c6f-9d93-261e80594c9e",
@@ -18087,7 +18087,78 @@
       "product-blinkit-3edf6568-125b-4f52-9ffd-d7956865c0d6",
       "product-blinkit-04b4adb2-43f1-46b0-ada0-9992c4d129c1",
       "product-blinkit-42693dee-1693-4227-85a7-befc43e18d6c",
-      "product-bigbasket-0aa14969-e8b2-40f3-b317-300d3a20f6c8"
+      "product-bigbasket-0aa14969-e8b2-40f3-b317-300d3a20f6c8",
+      "appstore-blinkit-3",
+      "appstore-blinkit-8",
+      "appstore-blinkit-9",
+      "appstore-blinkit-10",
+      "appstore-blinkit-11",
+      "appstore-blinkit-12",
+      "appstore-blinkit-13",
+      "appstore-blinkit-16",
+      "appstore-blinkit-19",
+      "appstore-blinkit-21",
+      "appstore-blinkit-24",
+      "appstore-blinkit-25",
+      "appstore-blinkit-29"
+    ]
+  },
+  {
+    "chunkId": "chunk-585",
+    "reviewCount": 25,
+    "reviewIds": [
+      "appstore-blinkit-31",
+      "appstore-blinkit-32",
+      "playstore-blinkit-eb3db40f-d441-4a19-957f-634d3b65133c",
+      "playstore-blinkit-2a297c0f-52f6-4dfc-acce-fbc64957be20",
+      "playstore-blinkit-4ef5276f-aab1-4950-9379-3825317cec94",
+      "playstore-blinkit-7f5995a1-354f-4d5b-adee-04fb3750b713",
+      "playstore-blinkit-074632ed-09fa-4d0d-aede-97a5e54091a4",
+      "playstore-blinkit-f7c90da7-0d62-402d-be09-8fc4fc3b3840",
+      "playstore-blinkit-cdd68d6d-3509-4a66-a5a2-8279291c6303",
+      "playstore-blinkit-3c80dc38-33af-4a03-b9fa-859b13d29e1e",
+      "playstore-blinkit-d4a33721-9c84-42dd-a504-c547967e730e",
+      "playstore-blinkit-0b7d4185-440b-472d-98b2-850cd7e0f522",
+      "playstore-blinkit-4ada3096-4158-4182-9de7-94caf6df3dc8",
+      "playstore-blinkit-13f29a65-388e-46e1-bc57-6d6bbe209f1b",
+      "playstore-blinkit-e8532232-92bb-4850-8561-4a72bb0034f9",
+      "playstore-blinkit-0aab9aa9-455d-4611-bffc-efaf9cfd5cc6",
+      "playstore-blinkit-f2847f82-dee3-4c51-a54e-9443772e08c2",
+      "playstore-bigbasket-81a9933f-5ea7-4979-bdbe-cc91f38721c4",
+      "playstore-bigbasket-df4741ad-2bc8-4a0e-a97f-555d997df8f5",
+      "playstore-bigbasket-0fddc55a-6fdc-4e3d-a824-4c96784a780b",
+      "playstore-bigbasket-8760de45-2d31-42a8-88f3-86ae83d731ee",
+      "playstore-bigbasket-98a855b5-de06-4dab-a4e6-8291b3b17d9d",
+      "playstore-bigbasket-2ca50e50-ef6a-4e9c-970a-39711d9f3d3b",
+      "playstore-bigbasket-7fe9b82d-a621-4228-a8b0-4fc792864bb7",
+      "playstore-bigbasket-378f1d1a-a116-4849-9d7a-4dfbfbae7309"
+    ]
+  },
+  {
+    "chunkId": "chunk-586",
+    "reviewCount": 21,
+    "reviewIds": [
+      "playstore-bigbasket-9428bb91-7bc9-46d9-a775-ae122c22ec11",
+      "playstore-bigbasket-1e25f127-486f-4f69-94f5-eeb7aced3062",
+      "playstore-bigbasket-d38ea347-6762-4f18-83dc-4576578cc999",
+      "playstore-bigbasket-ee604d36-4cc5-4ccb-9d74-73efae114ebc",
+      "playstore-bigbasket-8be9087d-f024-44d8-a7a1-9ebe0cbe9952",
+      "product-blinkit-625d45c6-8e56-420e-8f83-b505b4e09661",
+      "product-blinkit-0b954f11-5b3e-4d7c-b9a1-3f1a25be4d72",
+      "product-blinkit-8aea51dc-5f95-443e-b6e4-824199e6d118",
+      "product-blinkit-50024393-797a-4999-856f-784be424694e",
+      "product-blinkit-5e046524-6234-4ade-b4bf-5a1cac1a9054",
+      "product-blinkit-6a153363-2f31-4bdd-b68c-16b43c991df2",
+      "product-blinkit-535522f1-74e6-4756-bb3a-62a610d0a9cc",
+      "product-blinkit-d2c1c401-6870-495d-9e10-ec64293c1ae5",
+      "product-blinkit-ef8a52ec-01f4-41b6-8297-5800e2c01a23",
+      "product-blinkit-f751f282-04da-45df-a4b0-40f306f8db4b",
+      "product-blinkit-48595729-42b0-401e-b911-2d0350b678ca",
+      "product-blinkit-d1d501da-0535-4571-a286-a5b9c0557827",
+      "product-blinkit-87f07e1d-8545-4996-b2a3-d842db06fbd9",
+      "product-blinkit-d5278b6f-dc79-4739-8432-48343e123ca4",
+      "product-blinkit-1377ce60-bf46-4c9b-b889-7c9c992d905d",
+      "product-blinkit-4b157e29-bf2d-4704-80f2-15497886ac10"
     ]
   }
 ]
