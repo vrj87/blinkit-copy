@@ -1,13 +1,13 @@
 {
-  "processedAt": "2026-12-21T21:13:47.806Z",
-  "inputCount": 28068,
-  "afterDedup": 28068,
-  "afterFilter": 14807,
-  "chunkCount": 593,
+  "processedAt": "2026-12-22T05:53:50.710Z",
+  "inputCount": 28144,
+  "afterDedup": 28144,
+  "afterFilter": 14845,
+  "chunkCount": 594,
   "sourceBreakdown": {
-    "play_store": 9027,
+    "play_store": 9049,
     "reddit": 412,
-    "app_store": 4266,
+    "app_store": 4282,
     "forum": 125,
     "social": 156,
     "product_review": 821
