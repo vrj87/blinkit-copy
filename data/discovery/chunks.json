@@ -18601,7 +18601,7 @@
   },
   {
     "chunkId": "chunk-601",
-    "reviewCount": 9,
+    "reviewCount": 25,
     "reviewIds": [
       "playstore-bigbasket-2c5f6d4d-d408-4dab-acad-4268a468b73a",
       "playstore-bigbasket-4e5bde65-45de-4b94-a3f0-3749b05850bb",
@@ -18611,7 +18611,54 @@
       "product-blinkit-8ec953bb-39ef-41f6-a934-8f12796e0fb5",
       "product-blinkit-75d76b34-9429-4491-993f-e1368ee038a7",
       "product-blinkit-28d57282-848c-48f4-9153-90431ad07d87",
-      "product-blinkit-51759075-e3a5-4bc6-a26d-3aec7885915b"
+      "product-blinkit-51759075-e3a5-4bc6-a26d-3aec7885915b",
+      "appstore-blinkit-1",
+      "appstore-blinkit-2",
+      "appstore-blinkit-7",
+      "appstore-blinkit-8",
+      "appstore-blinkit-9",
+      "appstore-blinkit-12",
+      "appstore-blinkit-13",
+      "appstore-blinkit-15",
+      "appstore-blinkit-16",
+      "appstore-blinkit-17",
+      "appstore-blinkit-18",
+      "appstore-blinkit-22",
+      "appstore-blinkit-24",
+      "playstore-blinkit-0744ee63-621f-4764-aa76-be87077464c3",
+      "playstore-blinkit-11a85bce-9e9b-4cf0-b022-a5431f2b75f3",
+      "playstore-blinkit-02490af4-2124-4d9b-8295-1a7b0ba0318f"
+    ]
+  },
+  {
+    "chunkId": "chunk-602",
+    "reviewCount": 25,
+    "reviewIds": [
+      "playstore-blinkit-db9e1fb2-1306-4145-be8e-75da5407963e",
+      "playstore-blinkit-c9936cfe-8fd9-4532-872e-e7405c5030c2",
+      "playstore-blinkit-5b75f275-2686-46c3-974b-7570af0e2c14",
+      "playstore-blinkit-fa45f496-f740-4e55-81e1-1240f6e6a135",
+      "playstore-blinkit-db092f9f-9869-4f0b-ae10-a09e854c2f1b",
+      "playstore-blinkit-201a3828-cb59-48a8-b32d-d7d0c3cb59a4",
+      "playstore-blinkit-aa321cc8-24c9-4b76-a3e4-9f6d976c2664",
+      "playstore-blinkit-4d7d282f-d104-4d3b-966c-932aecbd8bf8",
+      "playstore-blinkit-1f92e4be-38de-47cb-b5f5-38891b390439",
+      "playstore-blinkit-636a1855-daf0-44e8-ab49-8498c664b585",
+      "playstore-blinkit-56d84d44-d2ba-4739-83d8-e47af3218ab2",
+      "playstore-blinkit-96c0cb4c-0e9d-4ca5-84ed-cbb6aa86ede0",
+      "playstore-blinkit-ad9ab05a-82ce-4535-b35a-3a5554b61879",
+      "playstore-bigbasket-262c31ee-71b5-4d94-9683-05be69c40090",
+      "playstore-bigbasket-5f59a8aa-6654-4371-ad5a-b9780d30537b",
+      "playstore-bigbasket-34c1a384-c505-42e5-8f8d-bd549d58775e",
+      "playstore-bigbasket-fe18d2b1-c57a-420b-921e-d09dcee4aeb2",
+      "playstore-bigbasket-51fb9872-72d4-4d0d-8afd-d150f03b4980",
+      "playstore-bigbasket-50d01a49-7ad4-4577-9eff-b96c5c388623",
+      "playstore-bigbasket-f263b381-50fa-4916-a00d-fc06a4496510",
+      "playstore-bigbasket-f2077abe-44e0-42ed-b1bb-1d8f3845aa1b",
+      "playstore-bigbasket-86fe0838-37fe-4ae3-85c5-b21829d17c76",
+      "playstore-bigbasket-7924e041-abbd-413a-81df-8e4d177f9ac6",
+      "playstore-bigbasket-bb240e3d-f222-495d-9323-d90b0bbae875",
+      "product-blinkit-142e2bbd-a2e2-4e92-848c-28fc4011c88b"
     ]
   }
 ]

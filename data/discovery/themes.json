@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T19:14:58.829Z",
-  "reviewCount": 15009,
+  "generatedAt": "2026-12-24T05:43:47.457Z",
+  "reviewCount": 15050,
   "themes": [
     {
       "id": "theme-habit-reorder",
@@ -14,7 +14,7 @@
         "weekly_essentials_buyer",
         "young_professional"
       ],
-      "frequency": 136,
+      "frequency": 137,
       "quotes": [
         {
           "reviewId": "rev-001",
@@ -82,7 +82,7 @@
         "new_parent",
         "urban_professional"
       ],
-      "frequency": 569,
+      "frequency": 571,
       "quotes": [
         {
           "reviewId": "rev-001",
@@ -321,7 +321,7 @@
         "new_parent",
         "weekly_essentials_buyer"
       ],
-      "frequency": 1379,
+      "frequency": 1383,
       "quotes": [
         {
           "reviewId": "rev-010",
