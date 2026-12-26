@@ -227228,5 +227228,716 @@
     ],
     "textHash": "ae35cc6dbe72d934f6012370ac89dd77767f08814f534c8d65cab50c3a5687e9",
     "wordCount": 42
+  },
+  {
+    "id": "appstore-blinkit-1",
+    "source": "app_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "V Poor food handling and high pricing. V poor handling of food. Frozen and non-frozen items are usually delivered in one freezer bag. Which results in damage of biscuits and other soft items such as? Bread.",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "7692b33d405fbebb80b460403ad7df4ea107fa9b6811ed6509db478c9f2db480",
+    "wordCount": 36
+  },
+  {
+    "id": "appstore-blinkit-2",
+    "source": "app_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Worst app. Blinkit se mane choclate mangaya aur usme smell ayi toh mane return kiya toh meri cash on delivery hata di isi liye mane blinkit ko chod ke jio mart use karna chalu kar diya",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "a21dcd982fad46f1d2c88958f0662e2c9d711ed3693e64c41035bdadcc8220a8",
+    "wordCount": 36
+  },
+  {
+    "id": "appstore-blinkit-5",
+    "source": "app_store",
+    "date": "2026-12-25",
+    "rating": 4,
+    "text": "Best app for last minute delivery app. I would have given 5 star if on every order blinkit would charge 10 rupees platform fee.",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "c8a5970c3d77bbdc73a9217295c14891b5028ab751cbda784fda7962f32c5888",
+    "wordCount": 24
+  },
+  {
+    "id": "appstore-blinkit-6",
+    "source": "app_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "No refund of damage product. Difficulty to raise complaints",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "1f9b18cae3fe425e319db852dbaec0a748d74b1a503a0c8becfb30eca0cb9e3b",
+    "wordCount": 9
+  },
+  {
+    "id": "appstore-blinkit-7",
+    "source": "app_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Blinkit never exchange or return electronic items. Blinkit has very bad policy with electric items please before order any electronic items read carefully blinkit never return or exchange even you have defective items",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "63235f3e76d1717e503aa9522126f01ec2a9013377a909db1d1b03cb997624af",
+    "wordCount": 33
+  },
+  {
+    "id": "appstore-blinkit-9",
+    "source": "app_store",
+    "date": "2026-12-25",
+    "rating": 3,
+    "text": "Handling charges. Useless handling charges, like you are delivering some nuclear device. It's just groceries.",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "e7e17487d778da07a0a600f8ba2893bfbb18e7a277eb5cdc341ae7d4db79ffa8",
+    "wordCount": 15
+  },
+  {
+    "id": "appstore-blinkit-10",
+    "source": "app_store",
+    "date": "2026-12-25",
+    "rating": 5,
+    "text": "Very fast aap im so happy 🥰. Good aap 🥰",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "9b3fc40052316731377b393996fb5db47c368e5be1ca01083f3aa8252c28a489",
+    "wordCount": 10
+  },
+  {
+    "id": "appstore-blinkit-11",
+    "source": "app_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Customer policy for no exchange. I have order the duracell but confused with cell size, instaed of d i ordered c2. But talking to customer care, i cnt excange the product due to customer policy. Worst experience ever. Deleting the app. Not recommended to any one.",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "c29a5b744caeb9e67de06605f391546f3e1a284a86419c4271386d9cd1ca668a",
+    "wordCount": 46
+  },
+  {
+    "id": "appstore-blinkit-16",
+    "source": "app_store",
+    "date": "2026-12-24",
+    "rating": 1,
+    "text": "Customer support very poor. Poor quality customer support service",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "95a81b8575056f6242aa11ca322a6326668a6f1408f2157478c69ad516699049",
+    "wordCount": 9
+  },
+  {
+    "id": "appstore-blinkit-17",
+    "source": "app_store",
+    "date": "2026-12-24",
+    "rating": 5,
+    "text": "Nicest apppppo. This app is just soooooooo good and the best",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "29ba9024d706b132296e1fafd8fa1b75a7361c7b8295008cc23d3e91725704bd",
+    "wordCount": 11
+  },
+  {
+    "id": "appstore-blinkit-19",
+    "source": "app_store",
+    "date": "2026-12-24",
+    "rating": 1,
+    "text": "Fake discounts. Discount given as free delivery and then you are taking handling fee",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "4280ede0c3ae1f39e90d502cca9db89d93b149de0ebdf30d624dd654082cbab5",
+    "wordCount": 14
+  },
+  {
+    "id": "appstore-blinkit-20",
+    "source": "app_store",
+    "date": "2026-12-24",
+    "rating": 5,
+    "text": "Superb service. Superb service @majorda wishing your entire team a happy Christmas love you Blinkit",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "3d461d58fa420bac254fe79dfaeaaa1348480c48b58db64668f83810fa602641",
+    "wordCount": 15
+  },
+  {
+    "id": "appstore-blinkit-21",
+    "source": "app_store",
+    "date": "2026-12-24",
+    "rating": 5,
+    "text": "Great service. i am a new user will update the review later but as of now it’s an amazing app",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "c4fd778a67e154544d9b154dc9d454ee452db0ec6749e943225cb798abc425c5",
+    "wordCount": 20
+  },
+  {
+    "id": "appstore-blinkit-22",
+    "source": "app_store",
+    "date": "2026-12-24",
+    "rating": 5,
+    "text": "App interface is easy to use. Satisfied with the customer service",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "4d7ca1db8cdd0c077bcf30f1121bdbd7593d92ff428968bcd72ec03c635e0141",
+    "wordCount": 11
+  },
+  {
+    "id": "appstore-blinkit-26",
+    "source": "app_store",
+    "date": "2026-12-24",
+    "rating": 5,
+    "text": "Well done!!. You people are amazing! Thank you!! 🫶 I have been your first regular customer since it was Grofers!! Merry Christmas!! Keep up the good work!",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "5787dc63efbbeb43d8ea25d882fc817ab30c54ee4fe8566cd44e02201b2f1780",
+    "wordCount": 27
+  },
+  {
+    "id": "playstore-blinkit-5d76b0b8-1b2a-441a-a72e-d36a49029b3e",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 5,
+    "text": "you're the best services. Literally you're the best 👌👌👌👌👌",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=5d76b0b8-1b2a-441a-a72e-d36a49029b3e",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "66f99e5206f7a2fbe5bdcb6e4acdd649ed6fff73c450ba415ab3b690a766eb98",
+    "wordCount": 9
+  },
+  {
+    "id": "playstore-blinkit-52276ad1-e534-4472-8458-37367b5da44d",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 3,
+    "text": "the small star of terms n condition says alot than manipulative advertising...😉",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=52276ad1-e534-4472-8458-37367b5da44d",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "9cf05b86c154f231e9fea6f87629fa02c135381e8689412400c7e70a09cb588d",
+    "wordCount": 12
+  },
+  {
+    "id": "playstore-blinkit-3ccc30b3-0b24-4ceb-8eeb-6730f3f9bfe7",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Terrible! You can't cancel or change any specifics in case of mistaken orders. You are bloody stuck with the mistaken order.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=3ccc30b3-0b24-4ceb-8eeb-6730f3f9bfe7",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "57b37ce34499b399de8af4f1c5b711b9f7243c5f0bbecd61e42d13853fefa4bf",
+    "wordCount": 21
+  },
+  {
+    "id": "playstore-blinkit-af5e70ad-5ce2-4d60-af3a-2bc6efb6db1d",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "pretty bad discount for first time users as compared to other competitors",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=af5e70ad-5ce2-4d60-af3a-2bc6efb6db1d",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "cb9bbe6cbc26b9e0dea6881ce320ba423409d41a0f2ffeb6a33a523ac2bd8e94",
+    "wordCount": 12
+  },
+  {
+    "id": "playstore-blinkit-6445e1ab-9b98-41ad-9bcf-873ecb2c66b9",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "most horrible app it never refunds your money. I purchase a wrist watch of 1100. after delivery I saw that the same watches available of rs 800 in another app I ask for refund but they only have one answer extremely sorry most most frustrating app this is this was the second incident I have faced with blinkitt they never refund anything. it's my curse this app will be closed in few days. they make the customer so frustrated the app is working only because of the customer but facing frustration",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=6445e1ab-9b98-41ad-9bcf-873ecb2c66b9",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "a15db8bcd3d8e6c3a2badf77430dc9a5f2c02f37241261c97a6ef01b74cef2ff",
+    "wordCount": 91
+  },
+  {
+    "id": "playstore-blinkit-d44fb4b5-befe-4602-8272-596fba9786ef",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 5,
+    "text": "5/5 — Super convenient and reliable Blinkit has made everyday shopping so much easier. Deliveries are consistently fast, the app is clean and simple to use, and there's a great variety of products—from daily groceries to clothing and essentials. Returns and refunds are smooth and hassle-free whenever needed, and customer support responds quickly. Easily one of the most dependable quick-delivery apps around.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=d44fb4b5-befe-4602-8272-596fba9786ef",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "3ec76efbe786e711d6195b7cdbd271747dc9c77ad5f21d9daa24e4a49f19ec20",
+    "wordCount": 62
+  },
+  {
+    "id": "playstore-blinkit-93b94964-ba44-487e-8472-242869ebdd21",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 4,
+    "text": "the app is reliable and provides time to time service though it lags sometime when some huge national wide event is ongoing",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=93b94964-ba44-487e-8472-242869ebdd21",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "d9ec541d67ef819c1422b7493c4b85921df93d1e7ae7255e7b40b543dd2f355a",
+    "wordCount": 22
+  },
+  {
+    "id": "playstore-blinkit-58646a63-de0d-4b3a-8c12-5449d41cba50",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Most 3rd class app. Its better to walk n give business to local shops directly",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=58646a63-de0d-4b3a-8c12-5449d41cba50",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "a33ec78c788bd67eaa6079d810117c482bb6715249d976afcf774dd2dcec8b66",
+    "wordCount": 15
+  },
+  {
+    "id": "playstore-blinkit-aff21616-7ab8-4913-8514-1dc3435a543a",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "don't buy this app to electronics products this app not a return policy",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=aff21616-7ab8-4913-8514-1dc3435a543a",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "7d92640ce9c9318335f7dd193f126e73ff669ec0b4354828d914406831e2728e",
+    "wordCount": 13
+  },
+  {
+    "id": "playstore-blinkit-0e9a44ee-d292-4ca8-b1b8-959a47ac279a",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 5,
+    "text": "good app, very fast delivery and exact timing.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=0e9a44ee-d292-4ca8-b1b8-959a47ac279a",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "01feafd263c1f084c5c7d3d4589b541d8871a6be4296b158d3f23a174820b9ed",
+    "wordCount": 8
+  },
+  {
+    "id": "playstore-blinkit-2b4de532-a7f7-450a-956f-d951b5f79579",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "I wish I could give you a negative rating, but unfortunately, that option isn't available either! It is extremely disappointing that there is no simple or convenient option to cancel or amend an order, even when the payment has been made by mistake. The absence of a clearly accessible Order Cancellation button appears to be a deliberate attempt to restrict customers from exercising their basic rights. This kind of practice is completely unacceptable, customer-unfriendly and highly unethical.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=2b4de532-a7f7-450a-956f-d951b5f79579",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "7ebe9318e6caeeb8a33b6d30e043203d3f1245562f789dfd1cae8e0629b1b292",
+    "wordCount": 77
+  },
+  {
+    "id": "playstore-bigbasket-07420d58-bf89-4a96-9bbd-4e3d9f2462e3",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "product is very poor condition and cheap quality",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=07420d58-bf89-4a96-9bbd-4e3d9f2462e3",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "9f6b1913a60679f3b50644b5df2d6adb1626c5861ddfddda94db7bd9004088d6",
+    "wordCount": 8
+  },
+  {
+    "id": "playstore-bigbasket-687d3778-5ee6-42eb-a08a-925629661e76",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Bigbasket Delevery staff are Nonese they fight with their customer's residence and trying to receive double payment while the customer already paid online through Card and when refused by the customer to pay again the delivery boy bring at lest 10 people with him to threaten the customer then one of them bring police. The police warn the delivery boy for taking double payment also Bigbasket has such Badmash staff I recommend no one should buy any thing from Bigbasketket.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=687d3778-5ee6-42eb-a08a-925629661e76",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "b4b674b3cece963da90ce9c8bd1317ec8bc6e137d16220cf8ce85c4dd7ffd4b8",
+    "wordCount": 80
+  },
+  {
+    "id": "playstore-bigbasket-574ee997-85fa-4fff-87da-0316068ace19",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 5,
+    "text": "so fast delivery I like it , product is also good nice experience.amazing wonderful Thank you.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=574ee997-85fa-4fff-87da-0316068ace19",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "0a7a06a8f0146bc9e68fe054c0988965f937870dbfa3be1da648220095f2a4de",
+    "wordCount": 16
+  },
+  {
+    "id": "playstore-bigbasket-116f3222-1efd-4c6f-bfa8-5c029ba7e464",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "all is well but tamatoes quality is too low...very bad experience",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=116f3222-1efd-4c6f-bfa8-5c029ba7e464",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "bc1039e2f93d441b9537f3c145510d4c64b71625d5b541e482175e4ab9136f86",
+    "wordCount": 11
+  },
+  {
+    "id": "playstore-bigbasket-01e4886c-64ef-485c-a6dc-ba98897fedd3",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "worst experience from BigBasket.zero support after product delivery. damaged product given and mentioned as non returnable no use to purchase a product from Big-Basket. even product is 2 years old",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=01e4886c-64ef-485c-a6dc-ba98897fedd3",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "1f3e12030a8c598aed890a199c8fa9fa592fab89245ab55c7af35109300b93fb",
+    "wordCount": 30
+  },
+  {
+    "id": "playstore-bigbasket-3c16919b-3a15-4e44-b33c-a925c3f77ed8",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 4,
+    "text": "Thank you, Big Basket , for delivering my order on time. I really appreciate your prompt service and the efforts of the delivery team. Keep up the excellent work!",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=3c16919b-3a15-4e44-b33c-a925c3f77ed8",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "2fa19e0187a4d2f27160734d929757b9b2754dfb4fc0eeffcce71d399f35c452",
+    "wordCount": 29
+  },
+  {
+    "id": "playstore-bigbasket-359319b7-8161-4201-bcb4-b8abb7041360",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "unprofessional behaviour by delivery boy we have more option to purchase groceries like blinkit flipkart citykart. Due to tata only choose this Bigbasket . app also not receive our grievance",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=359319b7-8161-4201-bcb4-b8abb7041360",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "4e46d682b0e33fb109c19809790f61f9ce74502770c8def6183d1a9eb1dc63c0",
+    "wordCount": 30
+  },
+  {
+    "id": "playstore-bigbasket-d4bd2eff-d38e-44ad-a2f0-dd0a9010f23d",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 5,
+    "text": "Excellent Service Super 💯 I must say that Big Basket is really amazing and can be used a lot by the family.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=d4bd2eff-d38e-44ad-a2f0-dd0a9010f23d",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "8cbb2eaa435f53f5f56dcf2e508bd6b2441822ee06b3be0bf5977e053b29e1dc",
+    "wordCount": 22
+  },
+  {
+    "id": "playstore-bigbasket-d9e57640-023d-4fb2-bb74-d19cf09133ac",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 2,
+    "text": "Now a days even after payment done,big basket cancels order by saying this is far from my area.Also they use unparliamentory language even with senior citizens.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=d9e57640-023d-4fb2-bb74-d19cf09133ac",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "c5bd773075f268985cf24b7b29750633143f543814f368eb11e3628557709ade",
+    "wordCount": 26
+  },
+  {
+    "id": "playstore-bigbasket-624ac055-9eb0-42ea-a260-25bf2f8c3f37",
+    "source": "play_store",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "i got my cancelled order refund (cancelled by Bigbasket) in bbwallet instead of the source account and there's no way to transfer that money into my bank account. that's absolutely ridiculous.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=624ac055-9eb0-42ea-a260-25bf2f8c3f37",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "7b4e5883f91ee6b16a5b4e764d64dc42860d7583928aad451c6ab6c8e9719b59",
+    "wordCount": 31
+  },
+  {
+    "id": "product-blinkit-292f342d-6bcf-42f4-a00e-86aa70d46ddd",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 5,
+    "text": "Blinkit is one of the most convenient and useful apps for online shopping and grocery delivery. I really like the idea of getting groceries, snacks, stationery, household essentials, and many other things delivered right to my doorstep. The app makes shopping so much easier, especially when we need something urgently and do not have time to visit a nearby store. There are so many categories to explore keep it going",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=292f342d-6bcf-42f4-a00e-86aa70d46ddd",
+    "keywords": [
+      "blinkit",
+      "groceries"
+    ],
+    "textHash": "b417cc4c4fbd58d5f0a672cdd98a9cad0290486c25876d5c5055d5c6d0ea0ebe",
+    "wordCount": 70
+  },
+  {
+    "id": "product-blinkit-c9430e80-f1f4-4dbf-89f8-d6c5a1a54cab",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "They have extremely bad customer care policies and even worse stores. My item arrived completely soaked in some sort of oil seems it was kept near it and even after multiple pick up requests the store canceled the pickup without even assigning a delivery executive. And customer care team keeps saying the same thing that without pickup they can't refund. I am ready for that but neither do they pick up the item nor they refund. Highly unprofessional service.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=c9430e80-f1f4-4dbf-89f8-d6c5a1a54cab",
+    "keywords": [],
+    "textHash": "c09afb8fdab6f46d83d57e51955d93c22192b0a2dfd1827d522ea036a11e08da",
+    "wordCount": 79
+  },
+  {
+    "id": "product-blinkit-204d5363-9f08-4388-ac2e-263b6b10971d",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 5,
+    "text": "Blinkit excels at ultra-fast 10-minute deliveries across thousands of everyday essentials, backed by an intuitive app and vast city reach. However, steep handling, rain, and small-cart fees quickly inflate bills. Missing items, inconsistent fresh produce, and sluggish refund support can also frustrate shoppers. Overall, it is unbeatable for urgent convenience, though less ideal for budget bulk shopping.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=204d5363-9f08-4388-ac2e-263b6b10971d",
+    "keywords": [
+      "blinkit"
+    ],
+    "textHash": "b52f29b45143a63e9f469be006a99d36cb64141a8625694e0f8884cccefd801d",
+    "wordCount": 57
+  },
+  {
+    "id": "product-blinkit-34f92b07-75a5-4b64-b93a-fd51054380dc",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Blinkit marking orders as delivered without delivering them, no resolution or compensation I want to report a problem I've faced with Blinkit deliveries. The delivery partner picked up my order from the store, moved around elsewhere, came back towards my location and marked it as delivered. I never received the products. I reported this to customer support, but did not get a proper response. I have received no compensation.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=34f92b07-75a5-4b64-b93a-fd51054380dc",
+    "keywords": [
+      "blinkit"
+    ],
+    "textHash": "9c1af07aa9d53ea6e9ae9851f0d550911c6c9ba8df50c36065cc207cac5b7145",
+    "wordCount": 69
+  },
+  {
+    "id": "product-blinkit-e2f23901-a2d2-42a0-9f35-e972cad0a911",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Very Disappointing Experience with Blinkit! I received a very poor-quality product, and when I contacted customer support to request a return and refund, they refused to help. The support team kept giving scripted responses and did not make any effort to resolve my issue. Even after explaining the problem multiple times, they refused to escalate my complaint to a senior team. Customers pay for products expecting decent quality, but Blinkit does not seem to take customer satisfaction seriously.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=e2f23901-a2d2-42a0-9f35-e972cad0a911",
+    "keywords": [
+      "blinkit"
+    ],
+    "textHash": "52c7ca5a74e9afe5d98b6990a7d29ffb463899e747d7d81e83319efde09a8d51",
+    "wordCount": 78
+  },
+  {
+    "id": "product-blinkit-8f6f785a-e491-4a0a-afe1-38162b4ed5be",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "This app and business is completely a cheat and thug. This rating comment is for everyone to check at the time of checkout of products. While you add the products in your cart and the time of checkout. You will see a difference of huge. All are hidden there, you will not see any justification. Avoid Blinkit and buy from shops of your choice.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=8f6f785a-e491-4a0a-afe1-38162b4ed5be",
+    "keywords": [
+      "blinkit"
+    ],
+    "textHash": "e94d35efae90ced12a5a997cb8c13bdc28d9fc3c98689272c3b25efe7467be20",
+    "wordCount": 64
+  },
+  {
+    "id": "product-blinkit-bbfd583a-62a0-4f40-8c34-11ff7b4b6011",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "I had ordered kit kat miniatures when I received the packet it was supposed to have 12 pieces but had only 6 and when I tried to report this they said that they will gimme a new one and kept me waiting and later cancelled the order and no one was responding at the end it took them 1 hour in total to take back the item and initiate a refund",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=bbfd583a-62a0-4f40-8c34-11ff7b4b6011",
+    "keywords": [],
+    "textHash": "02bdd5dbee100eef3c90749de9f4b2b07645da99340e191e221a6068b3e985b7",
+    "wordCount": 71
+  },
+  {
+    "id": "product-blinkit-f9e11c0f-5d03-409d-b7d7-b78d4474f8f9",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "I ordered from Cake Walk after seeing a promotional offer that promised a gift coupon after successful delivery. My order was delivered, but I never received the promised coupon. I also tried contacting customer support, but the available options didn't cover my issue. I hope Blinkit looks into this and resolves it.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=f9e11c0f-5d03-409d-b7d7-b78d4474f8f9",
+    "keywords": [
+      "blinkit"
+    ],
+    "textHash": "ff62f264039b920fc80ddda719f00a31b7b7c324a1eab23e9b5765cf36672575",
+    "wordCount": 52
+  },
+  {
+    "id": "product-blinkit-3ebea9d8-cb7b-4a67-b0dd-fcc8a4a5c41d",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "worst quick delivery. They are doing digital fraud in the name of busniess. they will deliver rotten, defective items and customer support will say we cant do anything. Avoid them like a plauge. better use amazon and filpkart quick. they are more responsible if anything goes wrong. i have faced multiple issues.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=3ebea9d8-cb7b-4a67-b0dd-fcc8a4a5c41d",
+    "keywords": [],
+    "textHash": "978d318a0f4917a97e1f03c5c027813cd1b7ec4b209a4a00f3ab7806da12fa5d",
+    "wordCount": 52
+  },
+  {
+    "id": "product-blinkit-e78ec9d4-c9d7-4ccb-8274-37b7365b2e9e",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "I am very disappointed with the delivery service. I ordered multiple items, but the delivery rider handed over everything without even providing a carry bag. It was very inconvenient to manage so many items. This is not the kind of service I expect from blinkit",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=e78ec9d4-c9d7-4ccb-8274-37b7365b2e9e",
+    "keywords": [
+      "blinkit"
+    ],
+    "textHash": "9b8a13ef2427ca7588f6d7a98b8f6d104f5c56a7e6a67cba865c4c91e17afb11",
+    "wordCount": 45
+  },
+  {
+    "id": "product-blinkit-00450203-bc39-4adf-b10f-dd678ee0dac0",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 2,
+    "text": "My first experience was not good at all because the delivery person couldn't even reach me. He started arguing with me even though I was polite to him. The app is good, but the delivery service was disappointing, especially the behaviour of the delivery person. I hope I have a better experience next time!",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=00450203-bc39-4adf-b10f-dd678ee0dac0",
+    "keywords": [],
+    "textHash": "f78f2eb2296d83f3c7751be2f0c6eb22e33c90d30d25460412bd5d712b138c7c",
+    "wordCount": 54
+  },
+  {
+    "id": "product-blinkit-c9ca01ad-43c0-4089-9094-6c0fd102448f",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "0 star, Very disappointing experience! The original product was damaged, and even the replacement product arrived in poor condition. The replacement was not in acceptable condition either. Extremely unhappy with the service and product quality.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=c9ca01ad-43c0-4089-9094-6c0fd102448f",
+    "keywords": [],
+    "textHash": "a781efed4f18dfc7347597e5035f10faadd49f135c262a8e4faa1c1371b04bf4",
+    "wordCount": 35
+  },
+  {
+    "id": "product-bigbasket-54947319-0f74-4393-a269-2a7a31fd93b5",
+    "source": "product_review",
+    "date": "2026-12-25",
+    "rating": 1,
+    "text": "Very Disappointing Experience! This app is completely unreliable. The delivery service is extremely poor, and the order status is not updated properly. My order has been showing \"Packed\" for hours, even though the delivery time has already passed. Customer support is equally disappointing. They keep sending automated replies but fail to provide a clear answer or solution. I have contacted customer care multiple times, but my issue is still unresolved. Customers deserve better service and honest",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=54947319-0f74-4393-a269-2a7a31fd93b5",
+    "keywords": [],
+    "textHash": "5a1d7c432d4e15d336f89ca60da6dcccbe290714fa6c7867e77f06a5b46dcbed",
+    "wordCount": 76
   }
 ]
