@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T18:09:51.222Z",
-  "reviewCount": 15346,
+  "generatedAt": "2026-12-28T05:28:19.620Z",
+  "reviewCount": 15390,
   "themes": [
     {
       "id": "theme-habit-reorder",
@@ -48,7 +48,7 @@
         "weekly_essentials_buyer",
         "urban_professional"
       ],
-      "frequency": 478,
+      "frequency": 480,
       "quotes": [
         {
           "reviewId": "rev-001",
@@ -151,7 +151,7 @@
         "student",
         "new_parent"
       ],
-      "frequency": 611,
+      "frequency": 613,
       "quotes": [
         {
           "reviewId": "rev-004",
@@ -185,7 +185,7 @@
         "urban_professional",
         "student"
       ],
-      "frequency": 91,
+      "frequency": 92,
       "quotes": [
         {
           "reviewId": "rev-004",
@@ -253,7 +253,7 @@
         "student",
         "young_professional"
       ],
-      "frequency": 106,
+      "frequency": 107,
       "quotes": [
         {
           "reviewId": "rev-009",
@@ -321,7 +321,7 @@
         "new_parent",
         "weekly_essentials_buyer"
       ],
-      "frequency": 1412,
+      "frequency": 1414,
       "quotes": [
         {
           "reviewId": "rev-010",
