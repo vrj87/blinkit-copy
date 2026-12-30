@@ -19252,7 +19252,7 @@
   },
   {
     "chunkId": "chunk-622",
-    "reviewCount": 14,
+    "reviewCount": 25,
     "reviewIds": [
       "product-bigbasket-e95fedb3-f11c-4602-b574-ba304c4fb424",
       "product-bigbasket-9835ff42-4dce-4db2-bff8-9649bff625a9",
@@ -19267,7 +19267,41 @@
       "product-bigbasket-465a6083-950d-4eb9-9886-c4f5ba23c554",
       "product-bigbasket-2c535b04-21ab-4ee3-bf1d-0405b90bacc0",
       "product-bigbasket-74a6cd0c-d811-4438-a152-8ec5160c95c6",
-      "product-bigbasket-b3ef7073-8b42-4b51-b673-888f12e923b8"
+      "product-bigbasket-b3ef7073-8b42-4b51-b673-888f12e923b8",
+      "playstore-blinkit-44edf761-ae87-454b-879c-6af9aa916c2a",
+      "playstore-blinkit-6c7d41e7-7a9b-4e09-8aff-fb620b065aa4",
+      "playstore-blinkit-0b844679-9603-438d-b1ca-4d9084480502",
+      "playstore-blinkit-7fa59d11-e9c4-4b40-ab31-60c3c9b2dd1e",
+      "playstore-blinkit-dd125264-bd0e-41b7-9889-97e7cf178066",
+      "playstore-blinkit-04ae0af7-cebd-4886-8365-7ab7737cc397",
+      "playstore-blinkit-a3a626e9-9fec-4c7a-b92a-952b76e15f15",
+      "playstore-blinkit-6797df57-f57e-49bb-90dd-0782b410ea1f",
+      "playstore-blinkit-b61ca257-8a4d-4d96-be57-6cdbbebfb7db",
+      "playstore-blinkit-f00e477c-bc15-4949-ba0d-48cd3b048b99",
+      "playstore-blinkit-e885c1eb-e821-44f2-8577-dc926aff9314"
+    ]
+  },
+  {
+    "chunkId": "chunk-623",
+    "reviewCount": 17,
+    "reviewIds": [
+      "playstore-blinkit-d05dd231-ac6c-4a6c-8215-39b923b79131",
+      "playstore-blinkit-433205d8-9eb8-4767-82cc-d767328b5dbc",
+      "playstore-blinkit-178c2163-3303-4824-9190-fa5c4ad08d1d",
+      "playstore-blinkit-e3dae456-70bb-432b-8d29-4317ce79637a",
+      "playstore-bigbasket-740a7db5-fe58-4049-850e-cc3ea5bc82ed",
+      "playstore-bigbasket-84475fcf-734c-4dae-8848-6aab43d4278b",
+      "playstore-bigbasket-0d0f2825-409c-4ef7-96a8-0e3debef9569",
+      "playstore-bigbasket-854d8acc-194d-4e95-a275-41d72770a02d",
+      "playstore-bigbasket-7be6e01b-23f2-4ba9-9c35-b18b28b0d4fa",
+      "playstore-bigbasket-1b1d01ba-bbac-45ed-b106-beb938dc0014",
+      "playstore-bigbasket-b2db3fae-2fe6-4276-a092-99e443c3c4e9",
+      "playstore-bigbasket-79db64b8-aedb-4677-a058-bf303f07ea1d",
+      "playstore-bigbasket-0c681b8d-9f1e-4cdb-a9a2-9ddb98e69ed5",
+      "playstore-bigbasket-27daf29c-c087-4128-8a93-e1750d741d3f",
+      "playstore-bigbasket-0e4eb0ab-6ad3-40dd-97d8-cfce1fb62088",
+      "product-blinkit-bcde8862-5938-4351-bfb7-eda020a2d773",
+      "product-blinkit-36fa962c-8eb9-4582-b142-49f57184dc6a"
     ]
   }
 ]
