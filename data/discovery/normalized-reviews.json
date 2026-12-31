@@ -233225,5 +233225,440 @@
     "keywords": [],
     "textHash": "773efb8fdc8eb8ec495cc4c50a856366c15b92c30f4aadb1946b6ee45bdffd3f",
     "wordCount": 74
+  },
+  {
+    "id": "appstore-blinkit-1",
+    "source": "app_store",
+    "date": "2026-12-29",
+    "rating": 1,
+    "text": "No human agents or chat support. Blinkit has removed all human agents and chat support altogether. Even in high-value orders or serious issues like missing and incorrect items they are now just showing their email address when we report an issue in the app after delivery. This is a dark pattern so that people do not try to claim refunds or justice which should be made illegal in India.",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "c6c22a4a2a193baf344f2eb0eaeb07d5a810432fe52ae5a533a89065461a4fec",
+    "wordCount": 69
+  },
+  {
+    "id": "appstore-blinkit-5",
+    "source": "app_store",
+    "date": "2026-12-29",
+    "rating": 5,
+    "text": "Service vry good. Aap pheynyl aur khane ka samna ek sath dal rehe ho tyaan rakho",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "4f43d6aef341bfa4658d6aee99610acec7497413bb04c8b577a54ca998f88045",
+    "wordCount": 16
+  },
+  {
+    "id": "appstore-blinkit-6",
+    "source": "app_store",
+    "date": "2026-12-29",
+    "rating": 1,
+    "text": "Fraud totally. Totally fraud I have not received my item after I have complain they resend my my order..what a headache",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "a2b73575f27c0d2bfa84e0cc9a503a6e0cc935f6dabaa077071904a304b13838",
+    "wordCount": 21
+  },
+  {
+    "id": "appstore-blinkit-8",
+    "source": "app_store",
+    "date": "2026-12-29",
+    "rating": 5,
+    "text": "Satisfaction service view. Very quickly service and quality of product setsifactory ,if any complaints solve quickly Is good service",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "d97d2283ed048eee3cbb78b70dcf67f7e9ad83fbb38aead00017a7ac2637a552",
+    "wordCount": 19
+  },
+  {
+    "id": "appstore-blinkit-9",
+    "source": "app_store",
+    "date": "2026-12-29",
+    "rating": 1,
+    "text": "Damage product was delivered. Damage product was delivered",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "684344e86649c031c9bf069fb141fdb15a20ab02e00d6af28ed34288e2a562c5",
+    "wordCount": 8
+  },
+  {
+    "id": "appstore-blinkit-10",
+    "source": "app_store",
+    "date": "2026-12-29",
+    "rating": 3,
+    "text": "Please look into this. Why there is no any coupons or offers or anything here💁🏻",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "cc71b01298198771d435c7262e5d9ab8d7d33b18667f6bc2db08082806dde535",
+    "wordCount": 15
+  },
+  {
+    "id": "appstore-blinkit-11",
+    "source": "app_store",
+    "date": "2026-12-29",
+    "rating": 4,
+    "text": "Extra charges. Service is good, but don’t add any extra charges. And add direct customer care number also..",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "5c3e911bef919e66ae686eb618b6c3dd33e8112074050af791c9abf311bdfcda",
+    "wordCount": 18
+  },
+  {
+    "id": "appstore-blinkit-14",
+    "source": "app_store",
+    "date": "2026-12-29",
+    "rating": 1,
+    "text": "Thiss platform charges very high tax charges worst. Very costly",
+    "author_segment_hint": null,
+    "url": "https://itunes.apple.com/in/review?id=960335206&type=Purple%20Software",
+    "keywords": [
+      "blinkit",
+      "app store"
+    ],
+    "textHash": "71acd698ab0d4ea3f57ff928009d745df81a70f4e9934ed1ad4210dd0f126ccb",
+    "wordCount": 10
+  },
+  {
+    "id": "playstore-blinkit-7d6f3d69-b584-49d1-8a5e-afe0d2d0b579",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 1,
+    "text": "can't change or return the product on the same day also",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=7d6f3d69-b584-49d1-8a5e-afe0d2d0b579",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "433b767a450127845fbdeab6b1ba7953a2a8766db7db8285917c59410cc4bfed",
+    "wordCount": 11
+  },
+  {
+    "id": "playstore-blinkit-d31d37a7-c6d6-4e67-9032-1979d3d00deb",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 1,
+    "text": "I placed an order for three items on Blinkit on 30 December 2026. Based on past experience, I wanted to check the expiry dates of the milk and paneer, and also ensure that the eggs were not cracked. However, the delivery person, Mr Ashanoor Ali, behaved rudely and unprofessionally, asking me to hurry up and not waste his time. When I explained that I simply wanted to check the expiry dates and the condition of the eggs, his response remained discourteous. This is the first time I have encounte",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=d31d37a7-c6d6-4e67-9032-1979d3d00deb",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "0c838159b2b25251b4aa67811943a4d34ae261b3696a9b0e4300dc398c8b0167",
+    "wordCount": 89
+  },
+  {
+    "id": "playstore-blinkit-ecceba90-d399-4205-a1a3-6f2dfd9761a8",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "fast delivery fresh items I like it 👌 thanks blinking.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=ecceba90-d399-4205-a1a3-6f2dfd9761a8",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "a23391c82c6b6cf2d7e4b5898a26a90116105bf0568a8acd638869731f5d709d",
+    "wordCount": 10
+  },
+  {
+    "id": "playstore-blinkit-bd9b35de-b9ce-4e9f-9003-8494821aa65d",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "nice application to get instant discount & fast delivery",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=bd9b35de-b9ce-4e9f-9003-8494821aa65d",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "2a3991e698004cfc8a3567adc32d02083712cba0b3fe355e419a6ef73e63c45c",
+    "wordCount": 9
+  },
+  {
+    "id": "playstore-blinkit-253b9f51-0fba-430c-87fd-81b789eacd3d",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 2,
+    "text": "no option to locate the place on map with accuracy because of which there is always confusion while the product is delivered. There should be option to locate the place using map which can improve the overall delivery experience.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=253b9f51-0fba-430c-87fd-81b789eacd3d",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "f05fb857ca7330fa1d109d7d4d313e63c93fa5b5f8afb86cf6a5a2972f8a59e8",
+    "wordCount": 39
+  },
+  {
+    "id": "playstore-blinkit-a3cf1c5a-aa05-42b9-bdfb-8e8a22313ed5",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 4,
+    "text": "They make our work easier by delivering things on time.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=a3cf1c5a-aa05-42b9-bdfb-8e8a22313ed5",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "e6ad5dd05fe747dec34be428cd3b835b25991af58ae7b5465b8424a53a23db8e",
+    "wordCount": 10
+  },
+  {
+    "id": "playstore-blinkit-c23c6cc7-eae3-4e61-863b-987074a68574",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "Fast delivery, good service and a hassle-free shopping experience. Blinkit makes everyday shopping so convenient! 💛",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=c23c6cc7-eae3-4e61-863b-987074a68574",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "3367e56bbc563d94c6d02f23c027b9f773d64b6688636f06c8c98204485968bb",
+    "wordCount": 16
+  },
+  {
+    "id": "playstore-blinkit-79704aed-7c68-4ef4-9c13-5a9c8a53283a",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "fresh vegetables and Fruits not upto the mark , few are rotten",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=79704aed-7c68-4ef4-9c13-5a9c8a53283a",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "2c70646b35d7371820562b4f5ef87cf1ada4d5c126e48e3a37f299ed575b78fd",
+    "wordCount": 12
+  },
+  {
+    "id": "playstore-blinkit-f02a5a91-5ab9-487c-9767-59df3ed263cc",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "Cash on delivery wale mein 50 below se 10 below kardo blinkit please 🥺",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=f02a5a91-5ab9-487c-9767-59df3ed263cc",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "b2c172e6a29c93abf9199f539afda4891fb8441f40e5f7608aff16502d94d6d3",
+    "wordCount": 14
+  },
+  {
+    "id": "playstore-blinkit-80298584-9e23-4bcb-9c0e-abfb9df45f89",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "last mint aap nice fast delivery and good service blinkit",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=80298584-9e23-4bcb-9c0e-abfb9df45f89",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "47ecd29425405ef29fbb61c7ee815690679031a4cc7d23349251d8983bc8230f",
+    "wordCount": 10
+  },
+  {
+    "id": "playstore-blinkit-22f8916d-106f-4a0d-8838-bd9a3cbc4576",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 1,
+    "text": "Very Disappointing Experience with Blinkit I made two payments of ₹331 each, and both transactions were successful according to my bank. However, I have still not received my refund for the duplicate payment. I have contacted Blinkit customer support multiple times, sent several emails, and provided the necessary details. Unfortunately, I have received no proper resolution, only repetitive responses and false assurances. It is extremely disappointing that Blinkit is quick to accept",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=22f8916d-106f-4a0d-8838-bd9a3cbc4576",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "6cbc76d1f1346616e25e068926480b5d89bc60ef31e0a221ed3cab56d5b406f8",
+    "wordCount": 72
+  },
+  {
+    "id": "playstore-blinkit-3165bb52-3669-4157-88c2-ba2e64f24975",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 1,
+    "text": "worst app they are sending duplicate products and there is no option available for refund or replace",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=3165bb52-3669-4157-88c2-ba2e64f24975",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "c06c1bd7b62a6c78a551be276af959243587d88119537b35a9f73af9ae4788d7",
+    "wordCount": 17
+  },
+  {
+    "id": "playstore-blinkit-dce75766-6ca3-4ccb-ab8e-8d447ad19ac8",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 4,
+    "text": "A very good minutes devilery app.Prices are affordable. You should go for it!☺️♥️",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=dce75766-6ca3-4ccb-ab8e-8d447ad19ac8",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "fabdc2db1a7a8f3596f13ddaaa05e009d2539994480d3d262ded418426693738",
+    "wordCount": 13
+  },
+  {
+    "id": "playstore-blinkit-54c44d18-5598-4edb-b647-ed914795af4b",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "यह बहुत अच्छा संसाधन और ऐप है कि जो हमें गांव में रहते हुए भी हमें सम पहुंचने में मदद करताहै",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=54c44d18-5598-4edb-b647-ed914795af4b",
+    "keywords": [
+      "blinkit",
+      "play store"
+    ],
+    "textHash": "d9e4b9d21467f1a7abf2bd822cf985e83ddb3fc33b666b74fbcb3757a177e18d",
+    "wordCount": 21
+  },
+  {
+    "id": "playstore-bigbasket-b80b98ee-c388-408c-8c5a-488310f78abe",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "fast and quick delivery liked very much. iteams was cleared.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=b80b98ee-c388-408c-8c5a-488310f78abe",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "22785fe7a54bc56888849ba319e92b77f486715b8897cd391770af091d66f6f1",
+    "wordCount": 10
+  },
+  {
+    "id": "playstore-bigbasket-f30d6b5d-5c53-4d03-b56a-42654b9aee4b",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 4,
+    "text": "items are little expensive but service and deals are good",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=f30d6b5d-5c53-4d03-b56a-42654b9aee4b",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "b7f5a49c6f95e0c1aa86a72395f1f53e0bd05bbe7b32139875c26d0b6dde8657",
+    "wordCount": 10
+  },
+  {
+    "id": "playstore-bigbasket-b14e5965-2f81-4b94-9b95-ac40b4244a92",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 1,
+    "text": "worst experience in refunding money when I order product was in stock but after ten seconds of placing order they cancelled order and when I contact they were saying out of stock and money will refund within a week and still that product was showing to order",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=b14e5965-2f81-4b94-9b95-ac40b4244a92",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "99fe89bf5181305f8cd7e9551a49c026ce3b1dd6cbf3cd62013d94d21e987fa5",
+    "wordCount": 47
+  },
+  {
+    "id": "playstore-bigbasket-ea500500-62a1-4ca5-8dd2-a102728a7da7",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 3,
+    "text": "expiry dates should be well checked. Didn't liked handling charges even for morning 7 am delivery and bbdaily subscription stopped without any notification.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=ea500500-62a1-4ca5-8dd2-a102728a7da7",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "53227129d6580d5c1c7568a0fd38737199d9341e9e1e740a9770be19578b4723",
+    "wordCount": 23
+  },
+  {
+    "id": "playstore-bigbasket-4611ea02-4a42-438a-83a9-67827d16f220",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 1,
+    "text": "why my refund amount goes to bb wallet amount reduced while refund",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=4611ea02-4a42-438a-83a9-67827d16f220",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "a503e8b596fd9056858a57669bc49fcda3966f9353650edcb135fd39139f6885",
+    "wordCount": 12
+  },
+  {
+    "id": "playstore-bigbasket-7ed9e477-67e7-400c-abe8-137c916eb284",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 1,
+    "text": "Amount Rs.150.00 not deducted for first order as for your promise.",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=7ed9e477-67e7-400c-abe8-137c916eb284",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "fbfdc566cf80122b9f8bcc24c3632ddec499f5c603978bceb23d712385081cbc",
+    "wordCount": 11
+  },
+  {
+    "id": "playstore-bigbasket-f51fdfe3-d514-42e0-ac91-b7c2f4a3095d",
+    "source": "play_store",
+    "date": "2026-12-30",
+    "rating": 5,
+    "text": "Product pricing is good, good packing and product availability is great, over all good services 🙂👍",
+    "author_segment_hint": null,
+    "url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp&reviewId=f51fdfe3-d514-42e0-ac91-b7c2f4a3095d",
+    "keywords": [
+      "bigbasket",
+      "play store"
+    ],
+    "textHash": "6249b3ea16b4329b308afeddbda1f54d6ae44cc749a3bd1b419107d124fba3c4",
+    "wordCount": 16
   }
 ]
