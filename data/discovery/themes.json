@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T19:53:03.101Z",
-  "reviewCount": 15709,
+  "generatedAt": "2027-01-01T05:56:18.759Z",
+  "reviewCount": 15741,
   "themes": [
     {
       "id": "theme-habit-reorder",
@@ -321,7 +321,7 @@
         "new_parent",
         "weekly_essentials_buyer"
       ],
-      "frequency": 1440,
+      "frequency": 1445,
       "quotes": [
         {
           "reviewId": "rev-010",

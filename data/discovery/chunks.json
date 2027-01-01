@@ -19469,7 +19469,7 @@
   },
   {
     "chunkId": "chunk-629",
-    "reviewCount": 9,
+    "reviewCount": 25,
     "reviewIds": [
       "playstore-bigbasket-70321392-e900-4b8c-a60c-755474f938d9",
       "playstore-bigbasket-6245ac45-2068-4cb1-a4e7-815edb9852ef",
@@ -19479,7 +19479,45 @@
       "playstore-bigbasket-c734bd24-6dad-4a52-a95e-1a9ec7ef6437",
       "product-blinkit-4bc59f77-b6e6-457e-9660-a463451a3953",
       "product-blinkit-be2dc099-c78f-4f0b-acd0-50955bb283c4",
-      "product-blinkit-67961621-73cc-4244-a5d7-db6f3ece7e99"
+      "product-blinkit-67961621-73cc-4244-a5d7-db6f3ece7e99",
+      "appstore-blinkit-3",
+      "appstore-blinkit-6",
+      "appstore-blinkit-7",
+      "appstore-blinkit-8",
+      "appstore-blinkit-10",
+      "appstore-blinkit-14",
+      "appstore-blinkit-15",
+      "appstore-blinkit-19",
+      "appstore-blinkit-20",
+      "playstore-blinkit-bf723a58-b840-440d-9c6d-db1e5dd2fc60",
+      "playstore-blinkit-8b288c78-d528-4dad-b05d-2a15684db0f0",
+      "playstore-blinkit-8543d3f5-6a2c-44a5-bc1e-baa48c1dde4b",
+      "playstore-blinkit-afbf4034-41a8-430d-a3e9-356da56caa93",
+      "playstore-blinkit-411de74a-a3b1-4303-aeaf-950e2adaaf96",
+      "playstore-blinkit-55e5995d-8cce-4404-b1e8-ad26e194f6ad",
+      "playstore-blinkit-574c44ea-a847-43e2-80b8-546c9d33d6a8"
+    ]
+  },
+  {
+    "chunkId": "chunk-630",
+    "reviewCount": 16,
+    "reviewIds": [
+      "playstore-blinkit-dd1d5304-cdc8-4aae-ae73-caa4f641cd64",
+      "playstore-blinkit-8869c6c3-7a13-487b-ab65-563fb5e6b27c",
+      "playstore-blinkit-e8d5e7f2-a527-41e8-91f5-c2ceff5d9b7d",
+      "playstore-blinkit-63b6f577-af86-44bc-a3b4-4b798f592dce",
+      "playstore-blinkit-c8c808a5-1217-446f-81d9-a7addaaff5e2",
+      "playstore-blinkit-7565db83-c289-4c80-a32b-67d79cddff0a",
+      "playstore-blinkit-366a13e2-4631-4cb3-acf8-91da2b2c02ef",
+      "playstore-blinkit-3c1fe11f-8308-4742-b63e-6a07aeae0087",
+      "playstore-blinkit-10fe2fdf-24a7-463e-afc0-1f0de42c90b4",
+      "playstore-blinkit-ad325cb9-34ba-4b7b-85d0-efffdc8ef811",
+      "playstore-blinkit-83714a68-7890-4b02-a156-f1ecde20b7b2",
+      "playstore-blinkit-874e04ad-20dc-4289-a44a-44cd57396be6",
+      "playstore-bigbasket-b528fbd5-c2ae-4cb5-a60c-e2ed7781cecf",
+      "playstore-bigbasket-faa1365d-c8cc-484d-aa0b-4d79dc4b950d",
+      "playstore-bigbasket-ec0afe45-1913-4fa6-85f6-b369fc88cba3",
+      "playstore-bigbasket-209f8670-9630-495f-a238-1c2dade4e641"
     ]
   }
 ]
